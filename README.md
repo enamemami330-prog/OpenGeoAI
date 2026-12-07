@@ -31,6 +31,13 @@ An open-source Python and QGIS remote sensing and geospatial AI toolkit designed
 pip install -r requirements.txt
 python examples/run_synthetic_demo.py
 ```
+## QGIS Validation & Output Maps
+
+The remote sensing processing pipeline was tested and validated in **QGIS** using synthetic multispectral and elevation test datasets . The workflow automated the generation of spectral alteration indices and topographic derivatives as georeferenced GeoTIFF layers:
+
+* **Hydrothermal Alteration Indices:** Iron oxide (`v2_iron_oxide.tif`), clay/hydroxyl index (`v2_clay_index.tif`), and ferrous mineral ratio (`v2_ferrous_ratio.tif`) highlighting simulated alteration anomalies.
+* **Topographic & Structural Derivatives:** Slope raster (`v2_slope_deg.tif`) and aligned hillshade layers (`v2_hillshade_aligned1.tif`) for structural and lineament interpretation.
+* **Cartographic Visualization:** Styled in QGIS using singleband pseudocolor ramps to distinguish hydrothermal alteration zones and terrain features.
 
 ## License
 - **Code & Workflows:** MIT License
