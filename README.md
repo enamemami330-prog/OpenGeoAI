@@ -12,7 +12,24 @@ To test the workflow under realistic geological conditions, OpenGeoAI is being d
 1. **Data Ingestion & Preprocessing:** Automated normalization and masking of free **Sentinel-2 (L2A)**, **ASTER**, and **SRTM 30m DEM** datasets using `GDAL` and `Rasterio`.
 2. **Spectral & Morphometric Feature Engineering:** Iron oxide (`B4/B2`), clay/hydroxyl (`B11/B12`), and carbonate band ratios, Principal Component Analysis (PCA), and multi-directional DEM lineament extraction.
 3. **Interpretable Machine Learning:** Random Forest and Gradient Boosted models (`Scikit-learn`) calibrated against published USGS/BGS geological maps and drillhole records, generating prospectivity and spatial uncertainty rasters.
-4. **QGIS Integration:** Ready-to-open GeoTIFF, GeoPackage, and styled `.qgz` project templates accompanied by **English and Persian/Dari** documentation.
+4. **QGIS Integration:** Ready-to-open GeoTIFF, GeoPackage, and styled `.qgz` project templates accompanied by **English and Persian/Dari** documentation.# OpenGeoAI
+
+An open-source Python and QGIS remote sensing and geospatial AI toolkit designed to make geological mapping, hydrothermal alteration indexing, and mineral prospectivity workflows transparent, reproducible, and accessible—initially benchmarked around the **Mes Aynak** copper deposit context.
+
+## Repository Structure
+
+- `iron_oxide_index.py`: Standalone Sentinel-2 iron-oxide band ratio script.
+- `src/alteration_indices.py`: Hydrothermal alteration indices (`B11/B12` clay/hydroxyl ratio and optional `B11/B4` ratio) exported as compressed GeoTIFFs.
+- `src/pca_mineral_mapping.py`: Standardized Principal Component Analysis (PCA) across multi-band rasters exported as a multi-band GeoTIFF.
+- `examples/run_synthetic_demo.py`: Self-contained synthetic test script generating sample Sentinel-2-like GeoTIFFs and running alteration + PCA pipelines into `demo_outputs/`.
+- `docs/QGIS_Workflow_Guide.md`: Step-by-step instructions for loading and styling output GeoTIFF layers in QGIS.
+- `requirements.txt`: Python dependencies.
+
+## Quick Start
+
+```bash
+pip install -r requirements.txt
+python examples/run_synthetic_demo.py
 
 ## Repository Structure
 - `iron_oxide_index.py`: Sample script for computing the Sentinel-2 Iron Oxide Ratio (`B4/B2`) over the Mes Aynak prospect.
