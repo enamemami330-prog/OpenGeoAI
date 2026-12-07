@@ -30,9 +30,7 @@ An open-source Python and QGIS remote sensing and geospatial AI toolkit designed
 ```bash
 pip install -r requirements.txt
 python examples/run_synthetic_demo.py
-
-## Repository Structure
-- `iron_oxide_index.py`: Sample script for computing the Sentinel-2 Iron Oxide Ratio (`B4/B2`) over the Mes Aynak prospect.
+```
 
 ## License
 - **Code & Workflows:** MIT License
